@@ -1,0 +1,87 @@
+.floating-socials {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 1rem;
+    z-index: 1000;
+}
+
+.social-fab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: var(--white);
+    box-shadow: var(--shadow-md);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.social-fab:hover {
+    transform: scale(1.1);
+}
+
+/* WhatsApp Styling */
+.whatsapp-fab {
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+}
+
+.whatsapp-fab:hover {
+    background-color: #1EBE5D;
+    box-shadow: 0 10px 20px rgba(37, 211, 102, 0.4);
+}
+
+.secondary-fabs {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+}
+
+/* Show secondary FABs on hovering the container */
+.floating-socials:hover .secondary-fabs {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.fb-fab,
+.ig-fab {
+    width: 45px;
+    height: 45px;
+}
+
+.fb-fab {
+    background-color: #1877F2;
+}
+
+.fb-fab:hover {
+    box-shadow: 0 5px 15px rgba(24, 119, 242, 0.4);
+}
+
+.ig-fab {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.ig-fab:hover {
+    box-shadow: 0 5px 15px rgba(220, 39, 67, 0.4);
+}
+
+@media (max-width: 576px) {
+    .floating-socials {
+        bottom: 1.5rem;
+        right: 1.5rem;
+    }
+
+    .whatsapp-fab {
+        width: 55px;
+        height: 55px;
+    }
+}
